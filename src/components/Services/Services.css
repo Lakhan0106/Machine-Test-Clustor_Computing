@@ -1,0 +1,52 @@
+.services {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: black;
+}
+
+.services h2 {
+  font-size: 2.2rem;
+  color: #ff6347;
+  margin-bottom: 0.5rem;
+}
+
+.services-subtitle {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.services-list {
+  max-width: 600px;
+  margin: auto;
+  background: gray;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.services-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.services-list li {
+  font-size: 1.2rem;
+  margin: 0.8rem 0;
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid black;
+  transition: 0.3s ease;
+  cursor: default;
+}
+
+.services-list li:last-child {
+  border-bottom: none;
+}
+
+.services-list li:hover {
+  background: #ff6347;
+  color: white;
+  border-radius: 10px;
+  transform: scale(1.03);
+}
